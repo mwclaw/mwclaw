@@ -1,37 +1,17 @@
 # Mike Winkler
 
-![OpenClaw HR Workflows: human-owned decisions, source-backed workflows, and visible evidence](https://raw.githubusercontent.com/mwclaw/openclaw-hr-workflows/main/assets/openclaw-hr-social-preview.jpg)
+I work in HR and build tools for People teams. These examples show how I’d use AI to help a manager decide what to do next.
 
-HR leader building accountable agentic AI workflows for People teams.
+Take a team with twice as many corrections as the other shift. In this [fictional training decision](https://github.com/mwclaw/openclaw-hr-workflows/blob/main/skills/hr-decision-challenge/example.md), the team handled four times the volume. The manager needs to know which errors training could prevent before pulling people off the floor.
 
-I translate practical HR operating problems into bounded, source-backed workflows where people retain decision authority and the system leaves an inspectable evidence trail.
+## Try a workflow
 
-[Website](https://mikewinkleradvisory.com) · [HR Mission Control case study](https://mikewinkleradvisory.com/work/hr-mission-control) · [Public workflow repository](https://github.com/mwclaw/openclaw-hr-workflows)
+- [Check a claim against the original source](https://github.com/mwclaw/openclaw-hr-workflows/blob/main/skills/hr-source-verification/example.md) when the official link fails.
+- [Prepare a decision packet](https://github.com/mwclaw/openclaw-hr-workflows/tree/main/skills/hr-decision-packet) with the evidence and questions the decision maker still needs to resolve.
+- [Check whether a change reached the field](https://github.com/mwclaw/openclaw-hr-workflows/blob/main/skills/hr-implementation-tracker/example.md) after the new guide was published.
 
-## Start here
+## Review the work
 
-- [Selected work](https://github.com/mwclaw/openclaw-hr-workflows/blob/main/docs/selected-work.md) — six concrete projects with evidence labels and direct inspection paths
-- [Accountable Compliance Workflow Evidence Packet](https://github.com/mwclaw/openclaw-hr-workflows/blob/main/examples/accountable-compliance-workflow-evidence.md) — a two-minute path through sources, refusal tests, human approval, and audit evidence
-- [HR Decision Packet](https://github.com/mwclaw/openclaw-hr-workflows/tree/main/skills/hr-decision-packet) — a released, cross-platform workflow for evidence-backed people decisions
-- [Evaluated HRBP Retrieval Benchmark](https://github.com/mwclaw/openclaw-hr-workflows/tree/main/benchmarks/hrbp-retrieval) — a reproducible synthetic benchmark with visible failures
+The [HR workflow library](https://github.com/mwclaw/openclaw-hr-workflows) includes worked examples, templates and a [retrieval benchmark](https://github.com/mwclaw/openclaw-hr-workflows/tree/main/benchmarks/hrbp-retrieval) you can run yourself. The examples are synthetic. The benchmark shows where a search missed relevant evidence.
 
-## Selected public work
-
-| Project | What it demonstrates |
-|---|---|
-| Accountable compliance workflow | Source separation, refusal behavior, human approval, and reconstructable evidence |
-| HR Decision Packet | A reusable skill that turns incomplete HR questions into reviewable decision packets |
-| HRBP retrieval benchmark | Evaluation against synthetic questions instead of relying on demo impressions |
-| Human judgment learning loop | Learning from explicit review without silently automating sensitive decisions |
-| Retrieval-before-recall gate | A procedure for checking prior-event evidence before answering from conversational context |
-| Workflow continuity and recovery | Ownership, queue, memory, restart, rollback, and post-change verification controls |
-
-## Operating principles
-
-- Human judgment remains accountable.
-- Sources, uncertainty, and missing facts stay visible.
-- Sensitive HR workflows are bounded rather than autonomous.
-- Failure tests and recovery paths are part of the product.
-- Public examples are synthetic and intentionally exclude private systems and data.
-
-The public repository contains reusable patterns and demonstrations, not production client outcomes, legal advice, or autonomous employment-decision tooling.
+[Mike Winkler Advisory](https://mikewinkleradvisory.com) · [HR Mission Control case study](https://mikewinkleradvisory.com/work/hr-mission-control) · [ClawHub](https://clawhub.ai/mwclaw)
